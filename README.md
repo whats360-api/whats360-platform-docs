@@ -50,3 +50,8 @@ The dashboard uses QR linking for WhatsApp. This is not the Meta WhatsApp Cloud 
 | 17 | [خط الصفقات](reference-crm.md#section-17) | 36 | [سياسات واتساب](reference-campaigns.md#section-36) |
 | 18 | [العملاء](reference-crm.md#section-18) | 37 | [التحقق من رقم](reference-inbox.md#section-37) |
 | 19 | [مركز الميديا](reference-inbox.md#section-19) | 38 | [الإعدادات](reference-account.md#section-38) |
+
+## Contact / التواصل
+
+- Whats360 business WhatsApp: **+201030741766**
+- WhatsApp link: **https://wa.me/201030741766**
